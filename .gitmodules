@@ -1,0 +1,6 @@
+[submodule "src/external/moverscore"]
+	path = src/external/moverscore
+	url = https://github.com/AIPHES/emnlp19-moverscore.git
+[submodule "src/external/BARTScore"]
+	path = src/external/BARTScore
+	url = https://github.com/neulab/BARTScore.git
